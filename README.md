@@ -7,6 +7,9 @@ Antes de las redes neuronales y los Transformers, el procesamiento del lenguaje 
 Para demostrar este principio, implementé un generador de embeddings y motor de búsqueda semántica en Python sin usar frameworks externos:
 
 1️⃣ Matriz de coocurrencia
+
 2️⃣ PPMI (Positive Pointwise Mutual Information)
+
 3️⃣ SVD (Descomposición en Valores Singulares)
+
 4️⃣ Similitud del Coseno
